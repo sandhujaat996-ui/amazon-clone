@@ -42,10 +42,3 @@ https://github.com/sandhujaat996-ui/amazon-clone.git
 
 Author Name 
 Anish Sandhu
-
-
-(Add your live link here)
-
-👨‍💻 Author
-
-Your Name
